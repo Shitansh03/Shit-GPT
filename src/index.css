@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "highlight.js/styles/github-dark.css";
+
+
+/* index.css ya App.css me daal */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE aur Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
